@@ -375,7 +375,7 @@ const PUBLIC_BUILD = MODE === "export";
 // Décompte réel de la base sur le disque, hors Articles : en export, GRAPH ne
 // contient que des notes « publie » et ne peut donc pas servir à afficher un
 // taux de validation honnête.
-const STATS = {"publie": 565, "draft": 203, "relu": 1, "absent": 119, "tot_ed": 769, "non_publie": 204};
+const STATS = {"publie": 565, "draft": 205, "relu": 1, "absent": 119, "tot_ed": 771, "non_publie": 206};
 const FOLDER_LABEL = {Partis:"Parti",Personnalites:"Personnalité",Programmes:"Programme",Mesures:"Mesure",Etudes:"Étude",Confrontations:"Confrontation",Declarations:"Déclaration",Sources:"Source",Themes:"Thème",Articles:"Tribune"};
 const FOLDER_LABEL_PL = {Partis:"Partis",Personnalites:"Personnalités",Programmes:"Programmes",Mesures:"Mesures",Etudes:"Études",Confrontations:"Confrontations",Declarations:"Déclarations",Sources:"Sources",Themes:"Thèmes",Articles:"Tribunes"};
 const SRC_TAGS = {O:"officiel",SP:"source primaire",M:"média",W:"Wikipédia",E:"estimation / projection"};
@@ -1192,7 +1192,7 @@ function mentionsView(){
     <h3>${t("Responsabilité")}</h3>
     <p>${t("Malgré le soin apporté aux vérifications, des erreurs restent possibles ; toute correction signalée à l'adresse de contact sera étudiée. Les contenus en statut « draft » ou « relu » relèvent de la recherche interne et ne constituent pas des informations validées.")}</p>
 
-    <p class="muted" style="margin-top:1.4em">${t("Dernière mise à jour :")} 2026-12-24.</p>
+    <p class="muted" style="margin-top:1.4em">${t("Dernière mise à jour :")} 2026-12-25.</p>
   </div>`;
 }
 
